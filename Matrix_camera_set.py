@@ -34,7 +34,7 @@ def main():
     cap.set(cv2.CAP_PROP_FPS, 30)
 
     if not cap.isOpened():
-        print("❌ 无法打开摄像头")
+        print("无法打开摄像头")
         return
 
     print(f"摄像头已打开，分辨率：{IMG_WIDTH}x{IMG_HEIGHT}")
@@ -104,7 +104,7 @@ def main():
     )
 
     if not ret:
-        print("❌ 标定失败")
+        print("标定失败")
         return
 
     print(f"标定成功！重投影误差: {ret:.3f} px")
@@ -132,4 +132,5 @@ def main():
     cv2.destroyAllWindows()
 
 if __name__ == '__main__':
+
     main()
